@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Two Sum",
+    "platform": "any",
+    "difficulty": "Easy",
+    "notes": "Use hash map for O(n)"
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "notes": "Track min prefix"
+  },
+  {
+    "title": "Longest Subarray With Sum K",
+    "difficulty": "Medium",
+    "notes": "Prefix sum + map or sliding window if non-negative"
+  },
+  {
+    "title": "Minimum Window Substring",
+    "difficulty": "Hard",
+    "notes": "Sliding window with counts"
+  }
+]

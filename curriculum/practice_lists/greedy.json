@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Meeting Rooms / Activity Selection",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Easy/Medium",
+    "notes": "Sort by end-time"
+  },
+  {
+    "title": "Fractional Knapsack",
+    "difficulty": "Easy",
+    "notes": "Sort by value/weight ratio"
+  },
+  {
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "notes": "Greedy reachability"
+  },
+  {
+    "title": "Min Arrows to Burst Balloons",
+    "difficulty": "Medium",
+    "notes": "Interval merging/greedy"
+  }
+]

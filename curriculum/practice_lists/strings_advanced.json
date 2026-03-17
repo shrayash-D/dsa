@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Implement Trie (Prefix Tree)",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Medium",
+    "notes": "Insert, search, startsWith"
+  },
+  {
+    "title": "KMP - Pattern Search",
+    "difficulty": "Medium",
+    "notes": "Compute LPS array (prefix function)"
+  },
+  {
+    "title": "Rabin-Karp substring search",
+    "difficulty": "Medium",
+    "notes": "Rolling hash; handle collisions"
+  },
+  {
+    "title": "Autocomplete / prefix queries",
+    "difficulty": "Medium",
+    "notes": "Trie or sorted list"
+  }
+]

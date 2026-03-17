@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Two Sum",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Easy",
+    "notes": "Use map for complement lookup"
+  },
+  {
+    "title": "Group Anagrams",
+    "difficulty": "Easy",
+    "notes": "Sort or count-based key"
+  },
+  {
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "notes": "Use set for O(n)"
+  },
+  {
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "notes": "Prefix-sum map"
+  }
+]

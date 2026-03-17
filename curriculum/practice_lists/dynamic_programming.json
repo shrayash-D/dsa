@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Climbing Stairs / Fibonacci",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "notes": "Simple DP recurrences"
+  },
+  {
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "notes": "Min coins / coin change 2 variants"
+  },
+  {
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "notes": "DP O(n^2) and patience sorting O(n log n)"
+  },
+  {
+    "title": "Edit Distance",
+    "difficulty": "Hard",
+    "notes": "DP on strings (2D table)"
+  }
+]

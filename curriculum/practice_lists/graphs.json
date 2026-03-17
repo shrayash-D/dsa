@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Number of Islands",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Medium",
+    "notes": "BFS/DFS on grid"
+  },
+  {
+    "title": "Course Schedule I",
+    "difficulty": "Medium",
+    "notes": "Topological sort or cycle detect"
+  },
+  {
+    "title": "Shortest Path in Unweighted Graph (BFS)",
+    "difficulty": "Medium",
+    "notes": "Use BFS distances"
+  },
+  {
+    "title": "Detect Cycle in Directed Graph",
+    "difficulty": "Medium",
+    "notes": "DFS recursion stack or Kahn's algorithm"
+  }
+]

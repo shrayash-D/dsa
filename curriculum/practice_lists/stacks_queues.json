@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Valid Parentheses",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "notes": "Stack of chars"
+  },
+  {
+    "title": "Next Greater Element",
+    "difficulty": "Medium",
+    "notes": "Monotonic stack / indices"
+  },
+  {
+    "title": "Sliding Window Maximum",
+    "difficulty": "Hard",
+    "notes": "Monotonic queue (deque)"
+  },
+  {
+    "title": "Evaluate Reverse Polish Notation",
+    "difficulty": "Easy/Medium",
+    "notes": "Use stack to compute"
+  }
+]

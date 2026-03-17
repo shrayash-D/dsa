@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Binary Tree Inorder Traversal",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "notes": "Recursive and iterative"
+  },
+  {
+    "title": "Max Depth of Binary Tree",
+    "difficulty": "Easy",
+    "notes": "DFS recursion"
+  },
+  {
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "notes": "In-order or bounds check"
+  },
+  {
+    "title": "Lowest Common Ancestor",
+    "difficulty": "Medium",
+    "notes": "BST vs binary tree approaches"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Fenwick Tree (BIT) - Range Sum",
+    "platform": "Any",
+    "difficulty": "Medium",
+    "notes": "Implement point update + prefix sum"
+  },
+  {
+    "title": "Segment Tree with Lazy Propagation",
+    "difficulty": "Hard",
+    "notes": "Range update + range query"
+  },
+  {
+    "title": "DSU - Count Components",
+    "difficulty": "Medium",
+    "notes": "Union-Find with path compression"
+  },
+  {
+    "title": "Coordinate Compression + queries",
+    "difficulty": "Medium/Hard",
+    "notes": "Compress values before using BIT/SegTree"
+  }
+]

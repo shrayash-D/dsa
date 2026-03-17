@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Reverse Linked List",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Easy",
+    "notes": "Iterative and recursive"
+  },
+  {
+    "title": "Linked List Cycle",
+    "difficulty": "Easy/Medium",
+    "notes": "Floyd slow & fast"
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "notes": "Dummy node pattern"
+  },
+  {
+    "title": "Reverse Nodes in k-Group",
+    "difficulty": "Hard",
+    "notes": "Group reversal with pointer manipulation"
+  }
+]

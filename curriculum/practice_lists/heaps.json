@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Kth Largest Element in an Array",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "notes": "Use min-heap of size k"
+  },
+  {
+    "title": "Merge k Sorted Lists",
+    "difficulty": "Medium",
+    "notes": "Heap of (value,list_index,node)"
+  },
+  {
+    "title": "Sliding Window Median",
+    "difficulty": "Hard",
+    "notes": "Two-heaps or indexed heap"
+  },
+  {
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "notes": "Heap of size k or bucket sort"
+  }
+]

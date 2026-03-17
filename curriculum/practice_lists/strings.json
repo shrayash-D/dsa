@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "notes": "Two pointers ignoring non-alnum"
+  },
+  {
+    "title": "Group Anagrams",
+    "difficulty": "Easy",
+    "notes": "Sort string or char count signature"
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "notes": "Sliding window"
+  },
+  {
+    "title": "KMP / Minimum window substring variant",
+    "difficulty": "Hard",
+    "notes": "KMP or rolling hash"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Dijkstra (single-source shortest path)",
+    "platform": "LeetCode/GFG",
+    "difficulty": "Medium",
+    "notes": "Use PQ with (dist,node)"
+  },
+  {
+    "title": "Bellman-Ford",
+    "difficulty": "Medium",
+    "notes": "Detect negative cycles"
+  },
+  {
+    "title": "Kruskal's MST",
+    "difficulty": "Medium",
+    "notes": "Sort edges + DSU"
+  },
+  {
+    "title": "Network Delay Time",
+    "difficulty": "Medium",
+    "notes": "Dijkstra application"
+  }
+]

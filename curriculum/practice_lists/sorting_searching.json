@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Binary Search (classic)",
+    "platform": "Any",
+    "difficulty": "Easy",
+    "notes": "Implement lower/upper bound"
+  },
+  {
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "notes": "Pivot-based binary search"
+  },
+  {
+    "title": "Quickselect / Kth smallest",
+    "difficulty": "Medium",
+    "notes": "Partition-based selection"
+  },
+  {
+    "title": "Split Array Largest Sum (binary search on answer)",
+    "difficulty": "Hard",
+    "notes": "Feasibility check + binary search"
+  }
+]
